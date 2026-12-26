@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Tunnelier",
+  "identifier": "fr.tunnelier.desktop",
+  "build": { "frontendDist": "../ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      { "label": "main", "title": "Tunnelier", "width": 1120, "height": 680, "minWidth": 860, "minHeight": 480, "backgroundColor": "#e4eae6" }
+    ],
+    "security": {
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "deb", "appimage"],
+    "category": "DeveloperTool",
+    "publisher": "Diuxx",
+    "homepage": "https://github.com/Diuxx",
+    "shortDescription": "Gestionnaire de tunnels SSH",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.png", "icons/icon.ico"],
+    "windows": { "nsis": { "installMode": "currentUser", "languages": ["French"] } }
+  }
+}

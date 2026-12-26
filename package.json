@@ -1,0 +1,13 @@
+{
+  "name": "tunnelier",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "tauri dev",
+    "test": "cargo test --manifest-path src-tauri/Cargo.toml",
+    "build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1"
+  }
+}

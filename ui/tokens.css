@@ -1,0 +1,77 @@
+/* Couleurs et mesures. Un thème = un bloc. Pour en ajouter un :
+   copier un bloc, changer son nom, puis l'ajouter à THEMES dans app.js. */
+:root {
+  --font: "Overpass", system-ui, sans-serif;
+  --gap: 8px;
+  --radius-panel: 16px;
+  --radius-control: 9px;
+}
+
+:root, [data-theme="foret"] {
+  color-scheme: light;
+  --ground: #e4eae6;
+  --surface: #fbfcfb;
+  --field: #ffffff;
+  --line: #c6d1ca;
+  --ink: #12241b;
+  --ink-soft: #51645a;
+  --main: #14452f;
+  --main-strong: #0c3221;
+  --sign: #14452f;
+  --on-main: #ffffff;
+  --on-main-soft: #bcd6c8;
+  --tube: #14452f;
+  --tube-off: #dde4df;
+  --lamp: #ffc24a;
+  --lamp-off: #b3c0b8;
+  --alert: #a8321f;
+  --alert-ground: #f9e6e1;
+  --warn: #7a4f00;
+  --warn-ground: #fcefcf;
+}
+
+[data-theme="nuit"] {
+  color-scheme: dark;
+  --ground: #0d1a14;
+  --surface: #16281f;
+  --field: #0f1e17;
+  --line: #2f473b;
+  --ink: #e8f0eb;
+  --ink-soft: #9db3a7;
+  --main: #2a7a55;
+  --main-strong: #35916a;
+  --sign: #19492f;
+  --on-main: #ffffff;
+  --on-main-soft: #cfe8db;
+  --tube: #08110d;
+  --tube-off: #1e332a;
+  --lamp: #ffc24a;
+  --lamp-off: #3f584b;
+  --alert: #ff9c8a;
+  --alert-ground: #41201a;
+  --warn: #ffd37d;
+  --warn-ground: #3b2e10;
+}
+
+[data-theme="ardoise"] {
+  color-scheme: light;
+  --ground: #e3e8ee;
+  --surface: #fbfcfd;
+  --field: #ffffff;
+  --line: #c3ccd7;
+  --ink: #14202e;
+  --ink-soft: #526173;
+  --main: #1f4470;
+  --main-strong: #153357;
+  --sign: #1f4470;
+  --on-main: #ffffff;
+  --on-main-soft: #bfd2e8;
+  --tube: #1f4470;
+  --tube-off: #dce2e9;
+  --lamp: #ffc24a;
+  --lamp-off: #b0bbc8;
+  --alert: #a8321f;
+  --alert-ground: #f9e6e1;
+  --warn: #7a4f00;
+  --warn-ground: #fcefcf;
+}
