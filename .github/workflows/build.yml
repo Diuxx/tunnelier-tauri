@@ -40,3 +40,10 @@ jobs:
           name: ${{ matrix.nom }}
           path: ${{ matrix.fichiers }}
           if-no-files-found: error
+      - name: Version portable
+        if: runner.os == 'Windows'
+        uses: actions/upload-artifact@v4
+        with:
+          name: Tunnelier-Windows-portable
+          path: src-tauri/target/release/tunnelier.exe
+          if-no-files-found: error
